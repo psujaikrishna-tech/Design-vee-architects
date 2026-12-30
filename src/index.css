@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0b0b0d;
+  --color-obsidian-soft: #111114;
+  --color-obsidian-card: #151519;
+  --color-obsidian-elevated: #1b1b20;
+  --color-brass: #c9a46c;
+  --color-brass-light: #e0be86;
+  --color-travertine: #e7ddd0;
+  --color-parchment: #f5f0e8;
+  --color-muted: #9e968b;
+  --color-google-gold: #e8b84b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0b0d;
+    color: #f5f0e8;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0b0b0d;
+    color: #f5f0e8;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #c9a46c;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle architectural drafting grid for WebGL fallback and archive frames */
+.arch-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(201, 164, 108, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 164, 108, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.arch-grid-fine {
+  background-image:
+    linear-gradient(to right, rgba(245, 240, 232, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 240, 232, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle shimmer hairline sweep for primary brass buttons */
+.cta-glow {
+  box-shadow: 0 0 28px rgba(201, 164, 108, 0.22);
+}
+
+.cta-glow:hover {
+  box-shadow: 0 0 36px rgba(201, 164, 108, 0.34);
+}
